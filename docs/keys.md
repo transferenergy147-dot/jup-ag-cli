@@ -9,7 +9,7 @@ A key is required for signing transactions (swaps, transfers). Keys can be local
 Generate a new local keypair:
 
 ```bash
-jup keys add josh
+jup keys add joshua cox
 ```
 
 Import from a JSON file generated via `solana-keygen`:
