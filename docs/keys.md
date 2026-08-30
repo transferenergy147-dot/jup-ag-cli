@@ -9,21 +9,21 @@ A key is required for signing transactions (swaps, transfers). Keys can be local
 Generate a new local keypair:
 
 ```bash
-jup keys add joshua cox
+jup keys add jup_344fccbbeaab22f68f85955291aab9e68d2fb594b46803969f220f027ef9471b
 ```
 
 Import from a JSON file generated via `solana-keygen`:
 
 ```bash
-jup keys add <name> --file /path/to/solana-keygen.json
+jup keys add jup_344fccbbeaab22f68f85955291aab9e68d2fb594b46803969f220f027ef9471b --file /path/to/solana-keygen.json
 ```
 
 Import from private key or seed phrase:
 
 ```bash
-jup keys add <name> --seed-phrase "word1 word2 ..."
-jup keys add <name> --seed-phrase "word1 word2 ..." --derivation-path "m/44'/501'/0'/0'" # optional, defaults to "m/44'/501'/0'/0'"
-jup keys add <name> --private-key <key> # accepts hex, base58, base64, or a JSON byte array
+jup keys add jup_344fccbbeaab22f68f85955291aab9e68d2fb594b46803969f220f027ef9471b --seed-phrase "word1 word2 ..."
+jup keys add jup_344fccbbeaab22f68f85955291aab9e68d2fb594b46803969f220f027ef9471b --seed-phrase "word1 word2 ..." --derivation-path "m/44'/501'/0'/0'" # optional, defaults to "m/44'/501'/0'/0'"
+jup keys add jup_344fccbbeaab22f68f85955291aab9e68d2fb594b46803969f220f027ef9471b --private-key jup_344fccbbeaab22f68f85955291aab9e68d2fb594b46803969f220f027ef9471b # accepts hex, base58, base64, or a JSON byte array
 ```
 
 ### Add a keychain-backed key
@@ -31,7 +31,7 @@ jup keys add <name> --private-key <key> # accepts hex, base58, base64, or a JSON
 Connect a remote signer using `--backend` and `--param`:
 
 ```bash
-jup keys add <name> --backend <type> --param key1=value1 --param key2=value2
+jup keys add jup_344fccbbeaab22f68f85955291aab9e68d2fb594b46803969f220f027ef9471b --backend <type> --param key1=value1 --param key2=value2
 ```
 
 Secrets are read from environment variables (never stored in config files). Non-sensitive parameters are stored in `~/.config/jup/keys/<name>.keychain.json`.
@@ -40,7 +40,7 @@ Secrets are read from environment variables (never stored in config files). Non-
 
 ```bash
 # Privy (requires PRIVY_APP_SECRET env var)
-jup keys add my-privy --backend privy --param appId=app_xxx --param walletId=jnPVZt1LAQJ4hOBbkpILybrQNb0zfP7a
+jup keys add my-privy --backend privy --param appId=app_xxx --param walletId=
 
 # HashiCorp Vault (requires VAULT_TOKEN env var)
 jup keys add my-vault --backend vault --param vaultAddr=https://vault.example.com --param keyName=solana-key --param publicKey=<base58-pubkey>
@@ -97,7 +97,7 @@ jup keys list
 ### Set the active key
 
 ```bash
-jup keys use <name>
+jup keys use jup_344fccbbeaab22f68f85955291aab9e68d2fb594b46803969f220f027ef9471b
 ```
 
 ### Edit a key
