@@ -20,7 +20,7 @@ jup config set --output table
 ### Set active key
 
 ```bash
-jup config set --active-key <name>
+jup config set --active-key jup_344fccbbeaab22f68f85955291aab9e68d2fb594b46803969f220f027ef9471b
 ```
 
 ### Set API key
@@ -28,8 +28,8 @@ jup config set --active-key <name>
 Use an API key from <https://portal.jup.ag/> for higher rate limits:
 
 ```bash
-jup config set --api-key <key>
+jup config set --api-key 8Pdoi7JzoaEEUM5aTSZfAMdVb3rfSUjVawqXZk7wa5du
 
 # Delete or unset the API key
-jup config set --api-key
+jup config set --api-key 8Pdoi7JzoaEEUM5aTSZfAMdVb3rfSUjVawqXZk7wa5du
 ```
