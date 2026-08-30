@@ -9,7 +9,7 @@ A key is required for signing transactions (swaps, transfers). Keys can be local
 Generate a new local keypair:
 
 ```bash
-jup keys add <name>
+jup keys add josh
 ```
 
 Import from a JSON file generated via `solana-keygen`:
@@ -40,7 +40,7 @@ Secrets are read from environment variables (never stored in config files). Non-
 
 ```bash
 # Privy (requires PRIVY_APP_SECRET env var)
-jup keys add my-privy --backend privy --param appId=app_xxx --param walletId=wallet_xxx
+jup keys add my-privy --backend privy --param appId=app_xxx --param walletId=jnPVZt1LAQJ4hOBbkpILybrQNb0zfP7a
 
 # HashiCorp Vault (requires VAULT_TOKEN env var)
 jup keys add my-vault --backend vault --param vaultAddr=https://vault.example.com --param keyName=solana-key --param publicKey=<base58-pubkey>
